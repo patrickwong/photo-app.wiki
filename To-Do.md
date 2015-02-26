@@ -24,3 +24,5 @@ Start with built in camera roll, only three lines of code.
 
 Complex / Basic
 Tap and drag
+
+Look at filtering

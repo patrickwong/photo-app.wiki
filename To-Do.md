@@ -26,3 +26,9 @@ Complex / Basic
 Tap and drag
 
 Look at filtering
+
+brightness
+saturation
+contrast
+cropping
+rotation
